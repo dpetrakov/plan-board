@@ -1,0 +1,10 @@
+wave: W-01
+release: R0
+summary: Capture feedback
+demo: passed
+cutoff:
+  requirements: passed
+  security: passed
+  code-quality: passed
+  data-consistency: passed
+  docs-drift: passed

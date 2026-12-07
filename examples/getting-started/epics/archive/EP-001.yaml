@@ -1,0 +1,11 @@
+epic: EP-001
+summary: Build the feedback form
+wave: W-01
+stream: product
+status: done
+tasks:
+  - id: EP-001-T1
+    title: Validate feedback input
+    status: done
+release_gate:
+  verdict: ready

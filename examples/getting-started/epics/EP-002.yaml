@@ -1,0 +1,13 @@
+epic: EP-002
+summary: Release the feedback form
+wave: W-02
+stream: product
+status: in_progress
+tasks:
+  - id: EP-002-T1
+    title: Write the operator guide
+    status: done
+  - id: EP-002-T2
+    title: Approve the public launch
+    status: blocked
+    blocked_reason: 'needs-human: approve the final copy'
